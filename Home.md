@@ -4,7 +4,7 @@
 	<meta charset="utf-8">
 	<title>BB</title>
 	<meta name="description" content="Baruk's battle es un juego de cartas inovador y muy divertido">
-	<link rel="stylesheet" href="css/style.css.">
+	<link rel="stylesheet" href="https://github.com/lukae18/bbattle/wiki/style.ss">
 </head>
 <body>
 	<header>
